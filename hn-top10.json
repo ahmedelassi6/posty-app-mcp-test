@@ -1,0 +1,57 @@
+{
+  "source": "https://news.ycombinator.com",
+  "date": "2026-04-06",
+  "timestamp": "2026-04-06T15:41:32Z",
+  "top_stories": [
+    {
+      "rank": 1,
+      "title": "I Won't Download Your App. The Web Version Is A-OK",
+      "url": "https://www.0xsid.com/blog/wont-download-your-app"
+    },
+    {
+      "rank": 2,
+      "title": "Germany Doxes \"UNKN,\" Head of RU Ransomware Gangs REvil, GandCrab",
+      "url": "https://krebsonsecurity.com/2026/04/germany-doxes-unkn-head-of-ru-ransomware-gangs-revil-gandcrab/"
+    },
+    {
+      "rank": 3,
+      "title": "Book Review: There Is No Antimemetics Division",
+      "url": "https://www.stephendiehl.com/posts/no_antimimetics/"
+    },
+    {
+      "rank": 4,
+      "title": "What Being Ripped Off Taught Me",
+      "url": "https://belief.horse/notes/what-being-ripped-off-taught-me/"
+    },
+    {
+      "rank": 5,
+      "title": "Show HN: I built a tiny LLM to demystify how language models work",
+      "url": "https://github.com/arman-bd/guppylm"
+    },
+    {
+      "rank": 6,
+      "title": "Microsoft hasn't had a coherent GUI strategy since Petzold",
+      "url": "https://www.jsnover.com/blog/2026/03/13/microsoft-hasnt-had-a-coherent-gui-strategy-since-petzold/"
+    },
+    {
+      "rank": 7,
+      "title": "France pulls last gold held in US for $15B gain",
+      "url": "https://www.mining.com/france-pulls-last-gold-held-in-us-for-15b-gain/"
+    },
+    {
+      "rank": 8,
+      "title": "Gemma 4 on iPhone",
+      "url": "https://apps.apple.com/nl/app/google-ai-edge-gallery/id6749645337"
+    },
+    {
+      "rank": 9,
+      "title": "An open-source 240-antenna array to bounce signals off the Moon",
+      "url": "https://moonrf.com/"
+    },
+    {
+      "rank": 10,
+      "title": "PostHog (YC W20) Is Hiring",
+      "url": "https://news.ycombinator.com/item?id=47660343"
+    }
+  ]
+}
