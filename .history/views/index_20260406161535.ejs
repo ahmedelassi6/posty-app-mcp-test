@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posty Blog</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/" class="nav-brand">📝 Posty Blog</a>
+            <ul class="nav-menu">
+                <li><a href="/">Home</a></li>
+                <li><a href="/add" class="btn-add">+ Add Post</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="index-container">
+            <h1>Welcome to Posty Blog</h1>
+            
+            <% if (posts.length === 0) { %>
+                <div class="no-posts">
+                    <p>No posts yet. <a href="/add">Create one!</a></p>
+                </div>
+            <% } else { %>
+                <div class="posts-list">
+                    <% posts.forEach(post => { %>
+                        <article class="post-card">
+                            <h2 class="post-card-title">
+                                <a href="/post/<%= post.slug %>"><%= post.title %></a>
+                            </h2>
+                            <time class="post-card-date"><%= new Date(post.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }) %></time>
+                        </article>
+                    <% }); %>
+                </div>
+            <% } %>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Posty Blog. All rights reserved.</p>
+    </footer>
+</body>
+</html>
